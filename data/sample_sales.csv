@@ -1,0 +1,11 @@
+Date,Product,Category,Region,Sales,Quantity,Price,Customer_Type,Rating
+2024-01-01,Wireless Headphones,Electronics,North,1250.00,25,50.00,New,4.5
+2024-01-01,Desk Lamp,Home,South,480.00,16,30.00,Returning,4.2
+2024-01-01,Ergonomic Chair,Office,East,2100.00,7,300.00,VIP,4.8
+2024-01-01,Yoga Mat,Sports,West,320.00,20,16.00,New,4.3
+2024-01-01,Monitor Stand,Office,North,375.00,15,25.00,Returning,4.1
+2024-01-02,Bluetooth Speaker,Electronics,South,1800.00,30,60.00,New,4.6
+2024-01-02,Throw Blanket,Home,East,540.00,18,30.00,Returning,4.4
+2024-01-02,Standing Desk,Office,West,4200.00,6,700.00,VIP,4.9
+2024-01-02,Resistance Bands,Sports,North,250.00,25,10.00,New,4.0
+2024-01-02,Keyboard Tray,Office,South,280.00,14,20.00,Returning,3.9
